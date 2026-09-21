@@ -10,3 +10,6 @@ vim.opt.whichwrap:append("<,>,[,],h,l")
 
 -- Hyphens are keywords characters
 vim.opt.iskeyword:append("-")
+
+-- Add juliaup bin to PATH so Mason can find the julia executable
+vim.env.PATH = vim.env.PATH .. ":" .. vim.fn.expand("$HOME") .. "/.juliaup/bin"

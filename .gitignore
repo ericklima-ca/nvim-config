@@ -7,3 +7,7 @@ foo.*
 *.log
 data
 /lazy-report.txt
+.crush/
+spell/
+session/
+.netrwhist
