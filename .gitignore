@@ -11,3 +11,6 @@ data
 spell/
 session/
 .netrwhist
+.env
+.env.*
+*.local.lua
